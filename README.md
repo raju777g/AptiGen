@@ -4,7 +4,7 @@ AptiGen is an AI-powered aptitude mock test platform. Upload an image of aptitud
 
 **Live demo:** _https://aptigenai.netlify.app_
 
-**Frontend repository:** _https://github.com/raju777g/AptiGen-Frontend_
+**Backend repository:** _https://github.com/raju777g/AptiGen-Backend_
 
 **Frontend repository:** _https://github.com/raju777g/AptiGen-Frontend_
 
